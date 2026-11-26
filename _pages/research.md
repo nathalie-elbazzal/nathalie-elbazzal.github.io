@@ -13,6 +13,8 @@ Evidence from the Red Sea Crisis
   Best Graduate Student Paper Award - Sardinian Empirical Trade Conference (SETC - FREIT). Alghero, Italy, September 2026
 </div>
 
+[PDF (latest version)](/files/ElBazzal-Chokepoint-Risk-and-Trade.pdf)
+
 ## Work in Progress
 
 ### Geoeconomic Fragmentation and Market Integration during the Syrian Conflict
