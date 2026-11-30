@@ -13,7 +13,7 @@ Evidence from the Red Sea Crisis
   Best Graduate Student Paper Award - Sardinian Empirical Trade Conference (SETC - FREIT). Alghero, Italy, September 2026
 </div>
 
-CEPR ReCIPE Working Paper WP, November 2026. [CEPR page](https://grp.cepr.org/publications/recipe-working-papers/chokepoint-risk-and-trade-evidence-red-sea-crisis) | [PDF (latest version)](/files/ElBazzal-Chokepoint-Risk-and-Trade.pdf)
+CEPR ReCIPE Working Paper, November 2026. [CEPR page](https://grp.cepr.org/publications/recipe-working-papers/chokepoint-risk-and-trade-evidence-red-sea-crisis) | [PDF (latest version)](/files/ElBazzal-Chokepoint-Risk-and-Trade.pdf)
 
 ## Work in Progress
 
