@@ -193,7 +193,7 @@ redirect_from:
       <div class="news-date">Nov 2026</div>
       <div>
         <span class="news-head">CEPR ReCIPE Working Paper</span><br>
-        <em>Chokepoint Risk and Trade: Evidence from the Red Sea Crisis</em>
+        <a href="https://grp.cepr.org/publications/recipe-working-papers/chokepoint-risk-and-trade-evidence-red-sea-crisis" target="_blank"><em>Chokepoint Risk and Trade: Evidence from the Red Sea Crisis</em></a>
       </div>
     </div>
 
