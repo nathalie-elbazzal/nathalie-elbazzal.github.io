@@ -17,7 +17,7 @@ CEPR ReCIPE Working Paper, November 2026. [CEPR page](https://grp.cepr.org/publi
 
 ## Work in Progress
 
-### Geoeconomic Fragmentation and Market Integration during the Syrian Conflict
+### Fragmented trade and non-state control
 
 with [**Pierre-Louis Vézina**](https://pierrelouisvezina.weebly.com) (King's College London). 
 
