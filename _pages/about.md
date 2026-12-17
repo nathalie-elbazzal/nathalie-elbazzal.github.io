@@ -190,6 +190,15 @@ redirect_from:
   <div class="news-list">
 
     <div class="news-item">
+      <div class="news-date">Dec 2026</div>
+      <div>
+        <span class="news-head">Next-Geo Program 2027</span><br>
+        Selected for the Kiel Institute's one-year research and training fellowship in geoeconomics<br>
+        <a href="https://www.kielinstitut.de/institute/career/next-geo-program/" target="_blank">Kiel Institute for the World Economy</a>
+      </div>
+    </div>
+
+    <div class="news-item">
       <div class="news-date">Nov 2026</div>
       <div>
         <span class="news-head">CEPR ReCIPE Working Paper</span><br>
@@ -215,6 +224,9 @@ redirect_from:
       <p class="home-text">
         Growing up amid recurrent geopolitical tensions, and later working across the Middle East, I witnessed how political shocks reshape economic life: trade routes shift, markets fragment, and firms adapt to persistent uncertainty. These observations raised questions that have stayed with me ever since: how do geopolitical and geoeconomic shocks, from conflicts to sanctions, propagate through trade networks, markets, and global value chains, and who bears their costs?
         What began with my Master's theses has since grown into a broader research agenda. As a PhD candidate in Economics at the University of Paris 8 and a Research Affiliate at the Paris School of Economics, I address these questions by combining international trade with applied microeconometric methods, with a focus on maritime trade, market integration, and global value chains. My work is supported by a CEPR ReCIPE Big Research Grant.
+      </p>
+      <p class="home-text" style="margin-top: 0.8rem;">
+        I am also part of the 2027 cohort of the <a href="https://www.kielinstitut.de/institute/career/next-geo-program/" target="_blank">Next-Geo Program</a>, the Kiel Institute's one-year research and training fellowship in geoeconomics, which brings together around ten advanced PhD students and early postdocs from across Europe.
       </p>
       <div class="profile-links">
         <a href="https://cepr.org/about/people/nathalie-el-bazzal" target="_blank">CEPR Profile</a>
