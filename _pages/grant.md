@@ -45,7 +45,7 @@ author_profile: true
   <div class="award-title">Next-Geo Fellowship</div>
   <div class="award-year">2027</div>
   <div class="award-org"><a href="https://www.kielinstitut.de/institute/career/next-geo-program/">Kiel Institute for the World Economy</a></div>
-  <div class="award-text">One-year research and training fellowship in geoeconomics for around ten PhD students and early postdocs from across Europe, in partnership with CEPR, Bocconi, Oxford and Sciences Po.</div>
+  <div class="award-text">One-year research and training fellowship in geoeconomics for around ten advanced PhD students and early postdocs from across Europe, in partnership with CEPR, Bocconi, Oxford and Sciences Po.</div>
 </div>
 
 <div class="award">
